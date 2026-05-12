@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">MeterApp</string>
+    <string name="titulo_listado">Measurement List</string>
+    <string name="titulo_formulario">New Measurement</string>
+    <string name="lbl_nombre_medidor">Meter Name</string>
+    <string name="lbl_valor_medicion">Measurement Value</string>
+    <string name="lbl_tipo">Type</string>
+    <string name="lbl_valor">Value</string>
+    <string name="tipo_agua">Water</string>
+    <string name="tipo_luz">Light</string>
+    <string name="tipo_gas">Gas</string>
+    <string name="btn_guardar">Save Measurement</string>
+    <string name="lbl_fecha">Date</string>
+</resources>

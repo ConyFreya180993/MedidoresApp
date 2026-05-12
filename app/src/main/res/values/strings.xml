@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">MedidoresApp</string>
+    <string name="titulo_listado">Listado de Mediciones</string>
+    <string name="titulo_formulario">Nueva Medición</string>
+    <string name="lbl_nombre_medidor">Nombre Medidor</string>
+    <string name="lbl_valor_medicion">Valor Medición</string>
+    <string name="lbl_tipo">Tipo</string>
+    <string name="lbl_valor">Valor</string>
+    <string name="tipo_agua">Agua</string>
+    <string name="tipo_luz">Luz</string>
+    <string name="tipo_gas">Gas</string>
+    <string name="btn_guardar">Guardar Medición</string>
+    <string name="lbl_fecha">Fecha</string>
+</resources>
